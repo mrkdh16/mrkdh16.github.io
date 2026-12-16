@@ -3,9 +3,9 @@
   // Wall shelf: pothos vines + currently-reading books
   var shelfBooks = [
     { title: "The Fellowship of the Ring", author: "J.R.R. Tolkien", color: "#22344A", w: 15, h: 52 },
-    { title: "Dune", author: "Frank Herbert", color: "#b8683f", w: 14, h: 49 },
-    { title: "White Nights", author: "Fyodor Dostoyevsky", color: "#e9dcc0", w: 9, h: 45 },
-    { title: "Darwin's Cathedral", author: "David Sloan Wilson", color: "#4682A9", w: 11, h: 44, lean: 14 }
+    { title: "Dune Messiah", author: "Frank Herbert", color: "#b8683f", w: 14, h: 49 },
+    { title: "Radical Hope", author: "Jonathan Lear", color: "#e9dcc0", w: 9, h: 45 },
+    { title: "The Great Transformation", author: "Karl Polanyi", color: "#4682A9", w: 11, h: 44, lean: 14 }
   ];
   (function buildShelf() {
     var svg = document.getElementById('shelf-svg');
